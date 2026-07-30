@@ -28,6 +28,16 @@ pipeline {
             }
         }
 
+        stage('Debug Files') {
+            steps {
+                sh '''
+            pwd
+            ls -la
+            find . -name Dockerfile -o -name dockerfile
+            '''
+            }
+        }
+
         stage('Build Docker Image') {
             steps {
                 sh 'docker-compose build --no-cache'
