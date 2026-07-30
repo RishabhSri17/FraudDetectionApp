@@ -1,0 +1,15 @@
+com\finance\frauddetection\repository\InMemoryTransactionRepository.class
+com\finance\frauddetection\controllers\dto\CustomerRequest.class
+com\finance\frauddetection\services\FraudAlertService.class
+com\finance\frauddetection\services\FraudDetectionService.class
+com\finance\frauddetection\repository\ITransactionRepository.class
+com\finance\frauddetection\FrauddetectionApplication.class
+com\finance\frauddetection\notes\LegacyCustomerMigrationComments.class
+com\finance\frauddetection\controllers\CustomerController.class
+com\finance\frauddetection\repository\ICustomerRepository.class
+com\finance\frauddetection\controllers\FraudAlertController.class
+com\finance\frauddetection\services\CustomerService.class
+com\finance\frauddetection\config\JacksonConfig.class
+com\finance\frauddetection\controllers\TransactionController.class
+com\finance\frauddetection\repository\SQLTransactionRepository.class
+com\finance\frauddetection\repository\TransactionRepository.class
